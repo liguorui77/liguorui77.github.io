@@ -22,3 +22,7 @@ location: "China"
 [Ex7](https://liguorui77.github.io/files/Ex7.zip)
 
 [Linklist](https://liguorui77.github.io/files/LinkList.zip)
+
+
+[2026-C++课程设计题目](https://liguorui77.github.io/files/2026-C++课程设计题目.docx)
+[计工学院C++课程设计报告模板及示例](https://liguorui77.github.io/files/计工学院C++课程设计报告模板及示例.docx)
