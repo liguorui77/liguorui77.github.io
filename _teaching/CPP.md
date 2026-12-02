@@ -23,6 +23,9 @@ location: "China"
 
 [Linklist](https://liguorui77.github.io/files/LinkList.zip)
 
-
-[2026-C++课程设计题目](https://liguorui77.github.io/files/2026-C++课程设计题目.docx)
+课程设计：[2026-C++课程设计题目](https://liguorui77.github.io/files/2026-C++课程设计题目.docx)
 [计工学院C++课程设计报告模板及示例](https://liguorui77.github.io/files/计工学院C++课程设计报告模板及示例.docx)
+
+考试安排：
+2027年1月6日 19:00-21:00 悉尼计科专业 [座次表-悉尼计科](https://liguorui77.github.io/files/座次表-悉尼计科.pdf)
+2027年1月6日 19:00-21:00 计工通信、物联网专业 [座次表-通信物联网](https://liguorui77.github.io/files/座次表-通信物联网.pdf)
