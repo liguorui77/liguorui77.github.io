@@ -24,6 +24,7 @@ location: "China"
 [Ex9](https://liguorui77.github.io/files/Ex9.zip)
 
 [Linklist](https://liguorui77.github.io/files/LinkList.zip)
+[12-4](https://liguorui77.github.io/files/abstract.cpp)
 
 课程设计：
 [2026-C++课程设计题目](https://liguorui77.github.io/files/2026-C++课程设计题目.docx)
